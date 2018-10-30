@@ -1,5 +1,13 @@
 login n/Alex Yeoh pass/password
 
+logout
+
+findUserByPhone 87438807 
+
+findUserByName Alex 
+
+findUser n/Bernice p/87438807 
+
 addEvent n/NUS Tennis Lunch a/ NUS
 
 selectEvent 1
