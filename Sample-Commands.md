@@ -45,3 +45,23 @@ displayPoll 1
 findEvent d/12-12-2018 pn/Alex Yeoh
 
 findEventByTime d/12-12-2018 t1/12:00 t2/13:45
+
+addFriend 1,2
+
+selectUser 1
+
+editUser n/Bernice Tan p/99272758 e/berniceyu@example.com a/Blk 30 Lorong 3 Serangoon Gardens, #07-18 pass/password
+
+selectUser 1
+
+editUser n/Bernice Yu p/99272758 e/berniceyu@example.com a/Blk 30 Lorong 3 Serangoon Gardens, #07-18 pass/password
+
+addUser n/TEST p/91111111 e/TEST@hotmail.com a/NUS SUC pass/password
+
+addFriend 1,7
+
+selectUser 1
+
+deleteUser 7
+
+selectUser 1
