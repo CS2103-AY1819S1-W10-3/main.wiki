@@ -1,10 +1,10 @@
-== LOGIN FEATURE ==
+**== LOGIN FEATURE ==**
 
 login n/Alex Yeoh pass/password
 
 logout
 
-== FIND USER FEATURE ==
+**== FIND USER FEATURE ==**
 
 findUserByPhone 87438807
 
@@ -12,7 +12,7 @@ findUserByName Alex
 
 findUser n/Bernice p/87438807
 
-== EVENT AND POLL FEATURE ==
+**== EVENT AND POLL FEATURE ==**
 
 addEvent n/NUS Tennis Lunch a/ NUS
 
@@ -30,7 +30,7 @@ addOption i/ 1 o/ Fine Food
 
 vote i/1 o/Techno
 
-== SCHEDULE FEATURE ==
+**== SCHEDULE FEATURE ==**
 
 editUser 1 tt/ http://modsn.us/H4v8s
 
@@ -54,7 +54,7 @@ findEvent d/12-12-2018 pn/Alex Yeoh
 
 findEventByTime d/12-12-2018 t1/12:00 t2/13:45
 
-== FRIEND FEATURE ==
+**== FRIEND FEATURE ==**
 
 addFriend 1,2
 
