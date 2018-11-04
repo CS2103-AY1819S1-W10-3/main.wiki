@@ -1,14 +1,12 @@
-**== LOGIN FEATURE ==**
+**== LOGIN/LOGOUT FEATURE ==**
 
 login n/Alex Yeoh pass/password
 
-logout
-
 **== FIND USER FEATURE ==**
 
-findUserByPhone 87438807
+findUser 87438807
 
-findUserByName Alex
+findUser Bernice
 
 findUser n/Bernice p/87438807
 
@@ -75,3 +73,6 @@ selectUser 1
 deleteUser 7
 
 selectUser 1
+
+**== LOGIN/LOGOUT FEATURE ==**
+logout
