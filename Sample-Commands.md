@@ -56,21 +56,37 @@ findEventByTime d/12-12-2018 t1/12:00 t2/13:45
 
 - Explain the minor enhancements: interest to represent users’ interests, tags to represent users’ groups that he/she is affiliated with
 - Explain how addFriend command works, both indexes must be specified...etc
+
 addFriend 1,1
+
 addFriend 1,100
+
 addFriend 0,1
+
 addFriend 1,2
+
 addFriend 1,2
+
 - Explain that if the friend of Alex changes his attributes, such as name, the friend list of Alex will reflect the change, same if the friend is deleted from the contact list
+
 editUser 2 n/Bernice Tan
+
 editUser 2 n/Bernice Yu
+
 addUser n/TEST p/91111111 e/TEST@hotmail.com a/NUS SUC pass/password
+
 addFriend 1,7
+
 deleteUser 7
+
 deleteFriend 1,2
+
 deleteFriend 1,2
+
 - Show that users can identify friends with similar interests to add through the suggestFriendsByInterests command
+
 addUser n/TEST p/91111111 e/TEST@hotmail.com a/NUS SOC pass/password i/study i/tennis
+
 suggestFriendsByInterests 1
 
 
