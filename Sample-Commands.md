@@ -36,7 +36,7 @@ editUser 2 tt/ http://modsn.us/lFDH3
 
 editUser 1 su/ monday 0000
 
-maxSchedule 1 2
+maxSchedule 1 2 sl/0800-0900
 
 addUser n/John Doe p/98765432 e/johnd@example.com a/311, Clementi Ave 2, #02-25 tt/http://modsn.us/H4v8s t/friends t/owesMoney pass/password
 
