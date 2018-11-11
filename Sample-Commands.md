@@ -30,11 +30,11 @@ vote i/1 o/Techno
 
 **== SCHEDULE FEATURE ==**
 
-editUser 1 tt/ http://modsn.us/H4v8s
+editUser tt/ http://modsn.us/H4v8s
 
-editUser 2 tt/ http://modsn.us/lFDH3
+editUser tt/ http://modsn.us/lFDH3
 
-editUser 1 su/ monday 0000
+editUser su/ monday 0000
 
 maxSchedule 1 2 sl/0800-0900
 
